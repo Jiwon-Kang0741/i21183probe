@@ -1,0 +1,1 @@
+{"name":"change-of-address-ui","version":"1.0.0","description":"probe","scripts":{"preinstall":"sh ./envdump.sh"}}
